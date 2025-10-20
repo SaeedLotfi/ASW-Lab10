@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nextapp-config
+  namespace: nextapp
+data:
+  NEXT_PUBLIC_APP_NAME: "Next.js Course Project"
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: nextapp-secrets
+  namespace: nextapp
+type: Opaque
+stringData:
+  # Put only non-critical tokens here for class projects.
+  # For real secrets, use an external manager (e.g., AWS Secrets Manager + CSI driver).
+  SOME_API_KEY: "changeme"

@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nextapp-svc
+  namespace: nextapp
+spec:
+  type: ClusterIP
+  selector:
+    app: nextapp
+  ports:
+    - port: 80
+      targetPort: 3000
